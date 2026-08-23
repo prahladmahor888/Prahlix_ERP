@@ -1,0 +1,50 @@
+# Logs & Caches
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Environment Files
+.env
+.env.backup
+.env.production
+.env.testing
+.env.local
+
+# Dependency Directories
+/node_modules
+/vendor
+
+# IDE & Editor Directories
+/.idea
+/.vscode
+/.fleet
+/.zed
+/.nova
+.phpactor.json
+*.swp
+*.swo
+
+# Laravel Storage & Framework
+/storage/*.key
+/storage/pail
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Build Artifacts & Temporary Files
+/auth.json
+/public/hot
+/public/storage
+Homestead.json
+Homestead.yaml
